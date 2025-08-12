@@ -1,0 +1,10 @@
+# node
+node_modules/
+
+# profiles
+profiles
+
+storage-state.json
+storage/
+
+screenshots/

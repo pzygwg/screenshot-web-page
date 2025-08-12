@@ -1,0 +1,20 @@
+{
+  "name": "screenshot-web-page",
+  "version": "0.1.0",
+  "description": "CLI to capture full-page, high-quality screenshots using Playwright",
+  "bin": {
+    "screenshot": "bin/screenshot"
+  },
+  "scripts": {
+    "postinstall": "playwright install chromium",
+    "start": "node bin/screenshot --help",
+    "lint": "echo 'no lint step'"
+  },
+  "keywords": ["screenshot", "playwright", "cli", "fullpage"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "playwright": "^1.47.2"
+  }
+}
